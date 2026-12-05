@@ -39,6 +39,11 @@
     h1 .mission-ending { white-space: nowrap; }
     .intro { max-width: 39rem; margin: 1.65rem 0 0; color: var(--body); }
     .intro + .intro { margin-top: .85rem; }
+    .mission-intro { max-width: 50rem; }
+    .mission-link { white-space: nowrap; }
+    @media (min-width: 53rem) {
+      .mission-conclusion { display: block; }
+    }
     .section { padding-block: clamp(3.3rem, 7.5vw, 6rem); }
     .section + .section { border-top: 1px solid var(--line); }
     .split { display: grid; grid-template-columns: minmax(10rem, .72fr) minmax(0, 1.65fr); gap: 1.6rem 4rem; }
@@ -88,8 +93,8 @@
         <img class="watermark" src="./coagi-logo.png" width="512" height="512" alt="">
         <p class="eyebrow" lang="en">CoAGI · MISSION</p>
         <h1 id="mission"><span>土と資源と知性を、</span><span>人が自分の手で扱えるみらいに<span class="mission-ending">向けて。</span></span></h1>
-        <p class="intro">科学を土台に、観察や実験で得た根拠を大切にしながら、農業・AI・ロボット・プログラミングをつなぎ、新しい暮らしをつくる会社です。</p>
-        <p class="intro">身近な資源を生かし、使い終えたものも、また役立つ資源に変えていく。そんな循環が当たり前になるみらいを目指しています。</p>
+        <p class="intro mission-intro">科学を土台に、観察や実験で得た根拠を大切にしながら、農業・AI・ロボット・プログラミングを<span class="mission-link">つなぎ、</span><span class="mission-conclusion">新しい暮らしをつくる会社です。</span></p>
+        <p class="intro mission-intro">身近な資源を生かし、使い終えたものも、また役立つ資源に変えていく。そんな循環が<span class="mission-link">当たり前になる</span><span class="mission-conclusion">みらいを目指しています。</span></p>
       </div>
     </section>
     <section class="section" id="about">
