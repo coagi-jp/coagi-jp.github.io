@@ -34,8 +34,9 @@
     .watermark { position: absolute; z-index: -1; inset: 50% -4% auto auto; width: min(51%, 31rem); height: auto; transform: translateY(-50%); opacity: .085; filter: grayscale(1) sepia(1); mix-blend-mode: multiply; pointer-events: none; }
     .eyebrow { margin: 0 0 1.1rem; font: 700 .75rem/1.4 var(--sans); letter-spacing: .19em; color: var(--earth); }
     h1, h2 { margin: 0; font-family: var(--serif); font-weight: 600; }
-    h1 { font-size: clamp(1.9rem, 4.5vw, 3.75rem); line-height: 1.45; letter-spacing: .025em; }
-    h1 span { display: block; }
+    h1 { font-size: clamp(1.9rem, 4.5vw, 3.5rem); line-height: 1.45; letter-spacing: .025em; }
+    h1 > span { display: block; }
+    h1 .mission-ending { white-space: nowrap; }
     .intro { max-width: 39rem; margin: 1.65rem 0 0; color: var(--body); }
     .intro + .intro { margin-top: .85rem; }
     .section { padding-block: clamp(3.3rem, 7.5vw, 6rem); }
@@ -86,7 +87,7 @@
       <div class="wrap">
         <img class="watermark" src="./coagi-logo.png" width="512" height="512" alt="">
         <p class="eyebrow" lang="en">CoAGI · MISSION</p>
-        <h1 id="mission"><span>土と資源と知性を、</span><span>人が自分の手で扱えるみらいに向けて。</span></h1>
+        <h1 id="mission"><span>土と資源と知性を、</span><span>人が自分の手で扱えるみらいに<span class="mission-ending">向けて。</span></span></h1>
         <p class="intro">科学を土台に、観察や実験で得た根拠を大切にしながら、農業・AI・ロボット・プログラミングをつなぎ、新しい暮らしをつくる会社です。</p>
         <p class="intro">身近な資源を生かし、使い終えたものも、また役立つ資源に変えていく。そんな循環が当たり前になるみらいを目指しています。</p>
       </div>
